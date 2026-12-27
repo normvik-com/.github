@@ -19,6 +19,7 @@ Normvik is a requirements, integration and AI delivery practice. We help teams t
 - [srs-ears-templates](https://github.com/normvik-com/srs-ears-templates) — ISO/IEC/IEEE 29148 SRS templates, EARS patterns, ambiguous-word stop list and checklists (EN/RU).
 - [ai-acceptance-kit](https://github.com/normvik-com/ai-acceptance-kit) — acceptance matrices, permission matrix YAML and golden-set checklists for RAG and AI agents.
 - [ai-visibility-audit](https://github.com/normvik-com/ai-visibility-audit) — zero-dependency Python CLI for robots.txt, llms.txt, ai.txt, Markdown alternates and JSON-LD.
+- [nfr-sla-templates](https://github.com/normvik-com/nfr-sla-templates) — NFR, SLA, RTO/RPO and acceptance clause templates based on ISO/IEC/IEEE 29148.
 
 ## Guides and research
 
